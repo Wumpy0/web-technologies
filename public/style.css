@@ -423,6 +423,24 @@ button:active {
     border: 2px solid var(--color-accent);
 }
 
+/* Главная страница: генератор случайных чисел (ЛР №6) */
+.random-number {
+    display: block;
+    margin: 8px 0;
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--heading-color);
+}
+
+.random-info {
+    color: var(--text-muted);
+}
+
+.random-error {
+    color: #ef5350;
+}
+
 /* Подвал */
 footer {
     background-color: var(--color-primary);

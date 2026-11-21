@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2e7d32">
+    <title>Генератор случайных чисел - Тимур Кушаков</title>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/main.js" defer></script>
+    <script src="/pwa.js" defer></script>
+</head>
+<body class="theme-dark">
+    <header>
+        <img src="/assets/img/avatar.jpg" alt="Портрет Тимура Кушакова" width="160" height="160" style="border-radius: 50%;">
+        <p class="name">Тимур Кушаков</p>
+        <h1>Генератор случайных чисел</h1>
+        <nav class="nav">
+            <ul class="nav-menu">
+                <li><a href="/">Главная</a></li>
+                <li><a href="/about">О себе</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main>
+            <section id="generator">
+                <h2>Случайное число</h2>
+                <p>Задайте диапазон и нажмите "Сгенерировать". Если поле не заполнено, используется значение
+                    по умолчанию: от 1 до 100.</p>
+                <form id="random-form" class="random-form">
+                    <p>
+                        <label for="min">Минимум</label>
+                        <input type="number" id="min" name="min" min="1" step="1" placeholder="1">
+                    </p>
+                    <p>
+                        <label for="max">Максимум</label>
+                        <input type="number" id="max" name="max" min="1" step="1" placeholder="100">
+                    </p>
+                    <p>
+                        <button type="submit">Сгенерировать</button>
+                    </p>
+                </form>
+                <output id="random-number" class="random-number" for="min max">-</output>
+                <p id="random-info" class="random-info"></p>
+                <p id="random-error" class="random-error" hidden></p>
+            </section>
+
+            <section id="api">
+                <h2>API</h2>
+                <ul>
+                    <li><a href="/api/random">/api/random</a> - случайное число от 1 до 100</li>
+                    <li><a href="/api/random?min=10&amp;max=50">/api/random?min=10&amp;max=50</a> - случайное число от 10 до 50</li>
+                    <li><a href="/api/status">/api/status</a> - состояние сервера</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Тимур Кушаков. Все права защищены.</p>
+    </footer>
+</body>
+</html>

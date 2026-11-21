@@ -1,0 +1,15 @@
+{
+  "name": "kushakov-lab6",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №6. Node.js и базовый сервер на Express (вариант 3)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Кушаков Тимур",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

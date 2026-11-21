@@ -1,0 +1,23 @@
+{
+    "name": "Генератор случайных чисел - Тимур Кушаков",
+    "short_name": "Генератор",
+    "description": "Лабораторная работа №6: сервер на Express, генератор случайных чисел и страница о себе",
+    "lang": "ru",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#111111",
+    "theme_color": "#2e7d32",
+    "icons": [
+        {
+            "src": "/assets/icons/pwa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/assets/icons/pwa/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
