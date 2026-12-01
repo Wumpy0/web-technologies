@@ -3,6 +3,7 @@
 
 const path = require("path");
 const express = require("express");
+const studentsRouter = require("./students-router");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -70,6 +71,8 @@ app.get("/api/random", (req, res) => {
         timestamp: new Date().toISOString()
     });
 });
+
+app.use("/api/students", studentsRouter);
 
 // Статические файлы: стили, скрипты, изображения, manifest.json, service worker
 app.use(express.static(PUBLIC_DIR));
